@@ -1,0 +1,6 @@
+{
+  "name": "보카셔플 (VocaShuffle)",
+  "description": "무제한 셔플 영단어 암기장 - 한/영 방향 전환, 체감 난이도별 선택 학습, 다중 단어 관리 기능 제공",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
